@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Write a relative link</title><desc id="desc">The examples folder contains Start here.md and weekly-report.html. In the note, write Open weekly report linked to weekly-report.html.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#7856b8" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#292632}.muted{fill:#706b78}.accent{fill:#7856b8}.mono{font-family:Consolas,monospace}</style>
+<rect x="1" y="1" width="1198" height="318" rx="14" fill="#faf9f6" stroke="#dedbd5"/>
+
+<text x="32" y="40" font-size="13" class="muted" letter-spacing="2">FIRST LINK / KEEP BOTH FILES IN YOUR VAULT</text>
+<text x="32" y="88" font-size="21" font-weight="600">Folder layout</text>
+<text x="40" y="136" font-size="18" class="mono">examples/</text>
+<path d="M53 151V229M53 178H83M53 229H83" stroke="#b4aabd" stroke-width="2" fill="none"/>
+<text x="98" y="184" font-size="18" class="mono">Start here.md</text>
+<rect x="89" y="207" width="277" height="35" rx="4" fill="#eee8f6"/>
+<text x="98" y="230" font-size="18" class="mono accent">weekly-report.html</text>
+<path d="M412 82V266" stroke="#dedbd5"/>
+<text x="453" y="88" font-size="21" font-weight="600">Inside Start here.md</text>
+<rect x="453" y="118" width="714" height="91" rx="8" fill="white" stroke="#dedbd5"/>
+<text x="475" y="171" font-size="18" class="mono">[Open weekly report](<tspan fill="#7856b8">weekly-report.html</tspan>)</text>
+<text x="453" y="246" font-size="16" class="muted">Same folder → just the filename.</text>
+<text x="453" y="276" font-size="16" class="muted">Subfolder → include the folder name, e.g. reports/report.html.</text>
+</svg>
