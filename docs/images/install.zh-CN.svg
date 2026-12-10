@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-labelledby="title desc">
-<title id="title">����������г���װ</title><desc id="desc">��һ�������á������������������ڶ��������� HTML External Opener������������װ�����á�</desc>
+<title id="title">从社区插件市场安装</title><desc id="desc">第一步：设置、第三方插件、浏览。第二步：搜索 HTML External Opener。第三步：安装并启用。</desc>
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#7856b8" stroke-width="1.5"/></marker></defs>
 <style>text{font-family:Arial,'Microsoft YaHei',sans-serif;fill:#292632}.muted{fill:#706b78}.accent{fill:#7856b8}.mono{font-family:Consolas,monospace}</style>
 <rect x="1" y="1" width="1198" height="208" rx="14" fill="#faf9f6" stroke="#dedbd5"/>
 
-<text x="32" y="38" font-size="13" class="muted" letter-spacing="2">��װ / OBSIDIAN �����</text>
+<text x="32" y="38" font-size="13" class="muted" letter-spacing="2">安装 / OBSIDIAN 桌面版</text>
 <path d="M370 120H407" stroke="#7856b8" stroke-width="2" marker-end="url(#arrow)"/><path d="M775 120H812" stroke="#7856b8" stroke-width="2" marker-end="url(#arrow)"/>
 <circle cx="52" cy="88" r="20" fill="#eee8f6"/><text x="52" y="94" font-size="17" class="accent" text-anchor="middle">1</text>
-<text x="86" y="94" font-size="22" font-weight="600">������</text>
-<text x="32" y="139" font-size="16" class="muted">���� �� ���������</text><text x="32" y="166" font-size="16" class="muted">�� ���</text>
+<text x="86" y="94" font-size="22" font-weight="600">浏览插件</text>
+<text x="32" y="139" font-size="16" class="muted">设置 → 第三方插件</text><text x="32" y="166" font-size="16" class="muted">→ 浏览</text>
 <circle cx="452" cy="88" r="20" fill="#eee8f6"/><text x="452" y="94" font-size="17" class="accent" text-anchor="middle">2</text>
-<text x="486" y="94" font-size="22" font-weight="600">����</text>
+<text x="486" y="94" font-size="22" font-weight="600">搜索</text>
 <text x="432" y="145" font-size="20" class="accent">HTML External Opener</text>
 <circle cx="852" cy="88" r="20" fill="#eee8f6"/><text x="852" y="94" font-size="17" class="accent" text-anchor="middle">3</text>
-<text x="886" y="94" font-size="22" font-weight="600">��װ������</text>
-<text x="832" y="139" font-size="16" class="muted">�����װ��Ȼ�����ò����</text><text x="832" y="166" font-size="16" class="muted">Ĭ�����ü��ɿ�ʼʹ�á�</text>
+<text x="886" y="94" font-size="22" font-weight="600">安装并启用</text>
+<text x="832" y="139" font-size="16" class="muted">点击安装，然后启用插件。</text><text x="832" y="166" font-size="16" class="muted">默认设置即可开始使用。</text>
 </svg>

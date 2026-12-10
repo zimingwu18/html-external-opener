@@ -12,7 +12,7 @@
 <text x="82" y="207" font-size="16" font-weight="600">Weekly notes.md</text>
 <path d="M82 225H316" stroke="#e9e6ed"/>
 <text x="82" y="252" font-size="15" class="muted">Notes, context, and links.</text>
-<text x="82" y="294" font-size="16" class="accent" text-decoration="underline">Open weekly report �J</text>
+<text x="82" y="294" font-size="16" class="accent" text-decoration="underline">Open weekly report ↗</text>
 <text x="82" y="331" font-size="13" class="muted">Click in Reading View</text>
 <path d="M350 268H389" stroke="#7856b8" stroke-width="2" marker-end="url(#arrow)"/>
 <rect x="405" y="200" width="236" height="134" rx="8" fill="white" stroke="#d5cfe0"/>

@@ -15,6 +15,6 @@
 <text x="453" y="88" font-size="21" font-weight="600">Inside Start here.md</text>
 <rect x="453" y="118" width="714" height="91" rx="8" fill="white" stroke="#dedbd5"/>
 <text x="475" y="171" font-size="18" class="mono">[Open weekly report](<tspan fill="#7856b8">weekly-report.html</tspan>)</text>
-<text x="453" y="246" font-size="16" class="muted">Same folder �� just the filename.</text>
-<text x="453" y="276" font-size="16" class="muted">Subfolder �� include the folder name, e.g. reports/report.html.</text>
+<text x="453" y="246" font-size="16" class="muted">Same folder → just the filename.</text>
+<text x="453" y="276" font-size="16" class="muted">Subfolder → include the folder name, e.g. reports/report.html.</text>
 </svg>

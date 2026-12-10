@@ -7,7 +7,7 @@ Open local HTML pages from your Obsidian notes in a browser.
 [![Release](https://img.shields.io/github/v/release/zimingwu18/html-external-opener?color=555555)](https://github.com/zimingwu18/html-external-opener/releases/latest)
 [![MIT License](https://img.shields.io/github/license/zimingwu18/html-external-opener?color=555555)](LICENSE)
 
-**[Install in Obsidian](https://obsidian.md/plugins?id=html-external-opener)** �� [Quick start](#quick-start) �� [Settings](#settings) �� **[��������](README.zh-CN.md)**
+**[Install in Obsidian](https://obsidian.md/plugins?id=html-external-opener)** · [Quick start](#quick-start) · [Settings](#settings) · **[简体中文](README.zh-CN.md)**
 
 ![Overview diagram: a note links to an HTML file in the same Vault, which opens in an external browser.](docs/images/overview.svg)
 
@@ -24,11 +24,11 @@ Requires **Obsidian Desktop 1.5.0+** and a local filesystem Vault. Supports Wind
 
 Available now in **Obsidian Community plugins**.
 
-1. Open **Settings �� Community plugins �� Browse**.
+1. Open **Settings → Community plugins → Browse**.
 2. Search for **HTML External Opener**.
 3. Select **Install**, then **Enable**.
 
-[Open the plugin listing ��](https://obsidian.md/plugins?id=html-external-opener)
+[Open the plugin listing →](https://obsidian.md/plugins?id=html-external-opener)
 
 ![Installation guide: browse Community plugins, search HTML External Opener, then install and enable.](docs/images/install.svg)
 
@@ -37,7 +37,7 @@ Available now in **Obsidian Community plugins**.
 
 1. Download `main.js` and `manifest.json` from the [latest release](https://github.com/zimingwu18/html-external-opener/releases/latest).
 2. Create `.obsidian/plugins/html-external-opener/` inside your Vault and put both files directly in it.
-3. Restart Obsidian and enable **HTML External Opener** in **Settings �� Community plugins**.
+3. Restart Obsidian and enable **HTML External Opener** in **Settings → Community plugins**.
 
 </details>
 
@@ -49,9 +49,9 @@ Copy this repository's entire [examples folder](examples) into your Vault, or us
 
 ```text
 Your Vault/
-������ examples/
-    ������ Start here.md
-    ������ weekly-report.html
+└── examples/
+    ├── Start here.md
+    └── weekly-report.html
 ```
 
 ### 2. Add a Markdown link
@@ -78,7 +78,7 @@ For filenames with spaces, use angle brackets or URL encoding:
 ```markdown
 [Open report](<reports/weekly report.html>)
 [Open report](reports/weekly%20report.html)
-[�򿪱���](reports/ÿ�ܱ���.html)
+[打开报告](reports/每周报告.html)
 ```
 
 ## Settings
@@ -108,7 +108,7 @@ Use the actual path on your machine. On macOS, use the executable inside the app
 | What happens | What to check |
 | --- | --- |
 | Clicking a link does not open the page | Confirm the plugin is enabled, use Reading View, and turn on **Intercept rendered Markdown links**. In the editor, use the command above. |
-| ��HTML file not found in this Vault�� | Check the filename and the path relative to the current note. Keep the file inside the same Vault. |
+| “HTML file not found in this Vault” | Check the filename and the path relative to the current note. Keep the file inside the same Vault. |
 | The page opens in a text editor | Change the system's default application for HTML files, or set **Browser executable path**. |
 | A custom browser will not launch | Enter an absolute path to an existing executable, without command-line flags. |
 | The page opens, but a script or request fails | Pages requiring a web server, some module imports, or service workers may need a local development server. |
@@ -135,4 +135,4 @@ npm run check
 
 This runs the tests, builds the plugin, and checks the manifest. Build output goes to `main.js` and `release-assets/`; generated files are excluded from Git.
 
-[Contribution guide](CONTRIBUTING.md) �� [Changelog](CHANGELOG.md) �� [Release checklist](PUBLISHING.md) �� [MIT License](LICENSE)
+[Contribution guide](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · [Release checklist](PUBLISHING.md) · [MIT License](LICENSE)

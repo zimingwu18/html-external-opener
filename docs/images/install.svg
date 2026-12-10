@@ -9,7 +9,7 @@
 <path d="M775 120H812" stroke="#7856b8" stroke-width="2" marker-end="url(#arrow)"/>
 <circle cx="52" cy="88" r="20" fill="#eee8f6"/><text x="52" y="94" font-size="17" class="accent" text-anchor="middle">1</text>
 <text x="86" y="94" font-size="22" font-weight="600">Browse plugins</text>
-<text x="32" y="139" font-size="16" class="muted">Settings �� Community plugins</text><text x="32" y="166" font-size="16" class="muted">�� Browse</text>
+<text x="32" y="139" font-size="16" class="muted">Settings → Community plugins</text><text x="32" y="166" font-size="16" class="muted">→ Browse</text>
 <circle cx="452" cy="88" r="20" fill="#eee8f6"/><text x="452" y="94" font-size="17" class="accent" text-anchor="middle">2</text>
 <text x="486" y="94" font-size="22" font-weight="600">Search</text>
 <text x="432" y="145" font-size="20" class="accent">HTML External Opener</text>
