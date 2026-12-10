@@ -1,63 +1,39 @@
-# Publishing checklist
+# Release checklist
 
-Repository: `https://github.com/zimingwu18/html-external-opener`
+HTML External Opener is already listed in the Obsidian Community plugins directory. Use this checklist for subsequent releases.
 
-## 1. Create the GitHub repository
+## 1. Prepare the version
 
-Create a **public** repository named `html-external-opener` under `zimingwu18`. Do not initialize it with a README, `.gitignore`, or license because those files are already included here.
+- Update `manifest.json` and `package.json`, and keep `package-lock.json` in sync.
+- Describe user-visible changes in [CHANGELOG.md](CHANGELOG.md).
+- Review the English and Chinese READMEs if behavior or settings changed.
+- Run `npm ci` and `npm run check` with Node.js 20 or later.
 
-Extract `html-external-opener-source.zip`, open PowerShell in the extracted `html-external-opener` directory, and run:
+## 2. Test in Obsidian Desktop
 
-```powershell
-npm run check
+Use a separate test Vault. Copy the generated `main.js` and `manifest.json` into `.obsidian/plugins/html-external-opener/`, then enable or reload the plugin.
 
-git init -b main
-git add .
-git commit -m "Initial release: HTML External Opener 1.0.0"
-git remote add origin https://github.com/zimingwu18/html-external-opener.git
-git push -u origin main
-```
+- Copy the repository's `examples` folder into the Vault. Open its report link from Reading View.
+- Open the same link using the editor command in Source Mode and Live Preview.
+- Check a Chinese filename and a filename with URL-encoded spaces.
+- Check a configured browser executable as well as the system default HTML application.
+- Confirm external `https://` links are not intercepted.
+- Confirm missing files and paths outside the Vault do not launch an external application.
 
-If Git says that `main` already exists or the repository is already initialized, do not repeat `git init`; inspect `git status` and continue from the appropriate step.
+Automated tests cover parsing, extension filtering, unsafe protocols, settings migration, and path containment. They do not replace testing in the Obsidian desktop application. Record the OS and Obsidian versions you checked.
 
-## 2. Create GitHub Release 1.0.0
+## 3. Publish the release
 
-Run `npm run build` first. It creates `release-assets/main.js` and `release-assets/manifest.json`.
+1. Commit and push the reviewed source changes.
+2. Create a GitHub Release with a tag that **exactly matches** `manifest.json`'s version, without a `v` prefix.
+3. Write release notes explaining the changes and any compatibility requirements.
+4. Attach `release-assets/main.js` and `release-assets/manifest.json` as **individual files**. A source archive is not a substitute for these assets.
+5. Publish the release and verify both assets are downloadable.
 
-On GitHub, open **Releases → Draft a new release**:
+Generated `main.js` and `release-assets/` are excluded from source control. The current plugin does not require `styles.css`.
 
-- Choose or create tag: `1.0.0` (must exactly match `manifest.json`).
-- Release title: `1.0.0`.
-- Description: copy `RELEASE_NOTES_1.0.0.md`.
-- Attach these two files individually from `release-assets/`:
-  - `main.js`
-  - `manifest.json`
+If you raise the minimum Obsidian version, follow Obsidian's current plugin versioning guidance and provide the appropriate `versions.json` mapping before publishing.
 
-Do not upload the source ZIP or the combined assets ZIP as a substitute for the two individual release assets. `styles.css` is optional and is not used by this release.
+## 4. Verify the update
 
-Publish the release, then verify that both files appear under the release's Assets section.
-
-## 3. Submit to the Obsidian Community directory
-
-1. Sign in at <https://community.obsidian.md/> with an Obsidian account.
-2. In your community profile, connect the GitHub account `zimingwu18`.
-3. Open the Plugins section and choose the action to add/submit a plugin.
-4. Submit `https://github.com/zimingwu18/html-external-opener`.
-5. Review the automated scan results. Fix all errors; warnings should also be reviewed.
-6. If you change the source or manifest after creating the release, increment the version in `manifest.json`, rebuild, publish a new matching GitHub Release, and request a fresh review.
-
-The Community directory reads the manifest from the repository's default branch and downloads the release assets whose tag matches the manifest version. The initial directory submission is only needed once; subsequent releases provide updates.
-
-## 4. Local acceptance test before submission
-
-Install the generated `html-external-opener-v1.0.0-install.zip` into a test Vault, then verify:
-
-- A relative `.html` link opens in the default HTML application.
-- A link with a Chinese filename opens correctly.
-- A link with URL-encoded spaces opens correctly.
-- `https://` links are not intercepted.
-- A missing HTML target produces no external launch.
-- A configured browser executable opens the page.
-- The editor command opens the HTML link under the cursor.
-
-The automated tests cover link parsing, extension filtering, unsafe protocols, and Vault path containment. They do not replace testing in the Obsidian desktop application on each supported OS.
+Check the Community plugin listing and install or update the published version in a test Vault. A new directory submission is not needed for each release.

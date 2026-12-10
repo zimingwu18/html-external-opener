@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weekly report �� HTML External Opener example</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; color: #292632; background: #faf9f6; }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 48px 24px; }
+    main { max-width: 860px; margin: auto; }
+    .eyebrow { font-size: 12px; letter-spacing: .14em; color: #706b78; }
+    h1 { font-size: clamp(32px, 6vw, 48px); letter-spacing: -.04em; margin: 22px 0 12px; }
+    p { line-height: 1.7; color: #706b78; }
+    .controls { display: flex; gap: 8px; margin: 28px 0; }
+    button { font: inherit; cursor: pointer; border: 1px solid #d5cfe0; border-radius: 6px; padding: 10px 18px; background: white; color: #493b60; }
+    button[aria-pressed="true"] { background: #7856b8; color: white; border-color: #7856b8; }
+    button:focus-visible { outline: 3px solid #bba6da; outline-offset: 3px; }
+    section { border: 1px solid #dedbd5; border-radius: 12px; padding: 28px; background: white; }
+    .heading { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+    h2 { font-size: 20px; margin: 0; }
+    output { color: #7856b8; font-weight: 600; }
+    .chart { height: 220px; display: flex; gap: 12px; align-items: end; margin-top: 32px; border-bottom: 1px solid #dedbd5; }
+    .column { flex: 1; height: 100%; display: flex; flex-direction: column; justify-content: end; align-items: center; gap: 8px; }
+    .bar { width: 65%; max-width: 72px; background: #bba6da; border-radius: 4px 4px 0 0; }
+    .value { font-size: 13px; color: #706b78; }
+    .days { display: flex; gap: 12px; margin-top: 12px; text-align: center; color: #706b78; font-size: 13px; }
+    .days span { flex: 1; }
+    footer { border-top: 1px solid #dedbd5; margin-top: 36px; padding-top: 16px; font-size: 13px; color: #706b78; }
+    @media (max-width: 480px) { body { padding: 28px 16px; } section { padding: 20px 12px; } .chart, .days { gap: 4px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="eyebrow">HTML EXTERNAL OPENER / EXAMPLE PAGE</div>
+    <h1>Weekly report</h1>
+    <p>A small interactive page, kept alongside your Markdown notes.<br>Switch weeks to explore the sample data. Everything runs locally.</p>
+    <div class="controls" aria-label="Select a week">
+      <button type="button" aria-pressed="true" data-week="0">Week 1</button>
+      <button type="button" aria-pressed="false" data-week="1">Week 2</button>
+    </div>
+    <section aria-label="Sample focus hours by day">
+      <div class="heading"><h2>Focus hours</h2><output aria-live="polite" id="total"></output></div>
+      <div class="chart" id="chart"></div>
+      <div class="days"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span></div>
+    </section>
+    <noscript><p>Enable JavaScript to view the interactive sample chart.</p></noscript>
+    <footer>Sample data �� No external scripts, fonts, or network requests.</footer>
+  </main>
+  <script>
+    const weeks = [[3, 5, 4, 7, 5], [4, 6, 3, 5, 8]];
+    const days = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'];
+    function showWeek(index) {
+      document.querySelectorAll('button').forEach(button => button.setAttribute('aria-pressed', String(Number(button.dataset.week) === index)));
+      document.getElementById('total').textContent = weeks[index].reduce((sum, hours) => sum + hours, 0) + ' hours total';
+      document.getElementById('chart').replaceChildren(...weeks[index].map((hours, day) => {
+        const column = document.createElement('div');
+        column.className = 'column';
+        column.setAttribute('aria-label', days[day] + ': ' + hours + ' hours');
+        const value = document.createElement('span');
+        value.className = 'value'; value.textContent = hours + 'h';
+        const bar = document.createElement('div');
+        bar.className = 'bar'; bar.style.height = (hours / 8 * 175) + 'px';
+        column.append(value, bar); return column;
+      }));
+    }
+    document.querySelectorAll('button').forEach(button => button.addEventListener('click', () => showWeek(Number(button.dataset.week))));
+    showWeek(0);
+  </script>
+</body>
+</html>

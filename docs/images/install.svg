@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-labelledby="title desc">
+<title id="title">Install from Community plugins</title><desc id="desc">Step 1: Settings, Community plugins, Browse. Step 2: Search for HTML External Opener. Step 3: Install, then Enable.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#7856b8" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#292632}.muted{fill:#706b78}.accent{fill:#7856b8}.mono{font-family:Consolas,monospace}</style>
+<rect x="1" y="1" width="1198" height="208" rx="14" fill="#faf9f6" stroke="#dedbd5"/>
+
+<text x="32" y="38" font-size="13" class="muted" letter-spacing="2">INSTALLATION / OBSIDIAN DESKTOP</text>
+<path d="M370 120H407" stroke="#7856b8" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M775 120H812" stroke="#7856b8" stroke-width="2" marker-end="url(#arrow)"/>
+<circle cx="52" cy="88" r="20" fill="#eee8f6"/><text x="52" y="94" font-size="17" class="accent" text-anchor="middle">1</text>
+<text x="86" y="94" font-size="22" font-weight="600">Browse plugins</text>
+<text x="32" y="139" font-size="16" class="muted">Settings �� Community plugins</text><text x="32" y="166" font-size="16" class="muted">�� Browse</text>
+<circle cx="452" cy="88" r="20" fill="#eee8f6"/><text x="452" y="94" font-size="17" class="accent" text-anchor="middle">2</text>
+<text x="486" y="94" font-size="22" font-weight="600">Search</text>
+<text x="432" y="145" font-size="20" class="accent">HTML External Opener</text>
+<circle cx="852" cy="88" r="20" fill="#eee8f6"/><text x="852" y="94" font-size="17" class="accent" text-anchor="middle">3</text>
+<text x="886" y="94" font-size="22" font-weight="600">Install &amp; enable</text>
+<text x="832" y="139" font-size="16" class="muted">Install the plugin, then enable it.</text><text x="832" y="166" font-size="16" class="muted">The default settings are ready to use.</text>
+</svg>

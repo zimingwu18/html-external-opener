@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+<title id="title">From note to browser</title><desc id="desc">Workflow diagram: a note and local HTML page remain in your Vault. Click the note link in Reading View to open the page in an external browser.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#7856b8" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#292632}.muted{fill:#706b78}.accent{fill:#7856b8}.mono{font-family:Consolas,monospace}</style>
+<rect x="1" y="1" width="1198" height="438" rx="14" fill="#faf9f6" stroke="#dedbd5"/>
+
+<text x="40" y="45" font-size="14" class="muted" letter-spacing="2">HTML EXTERNAL OPENER / WORKFLOW</text>
+<text x="40" y="92" font-size="34" font-weight="600">Your notes here. Your HTML in a browser.</text>
+<rect x="40" y="124" width="625" height="259" rx="10" fill="#f0eef5" stroke="#ddd7e7"/>
+<text x="62" y="155" font-size="14" class="accent">INSIDE YOUR VAULT</text>
+<rect x="62" y="177" width="275" height="180" rx="8" fill="white" stroke="#d5cfe0"/>
+<text x="82" y="207" font-size="16" font-weight="600">Weekly notes.md</text>
+<path d="M82 225H316" stroke="#e9e6ed"/>
+<text x="82" y="252" font-size="15" class="muted">Notes, context, and links.</text>
+<text x="82" y="294" font-size="16" class="accent" text-decoration="underline">Open weekly report �J</text>
+<text x="82" y="331" font-size="13" class="muted">Click in Reading View</text>
+<path d="M350 268H389" stroke="#7856b8" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="405" y="200" width="236" height="134" rx="8" fill="white" stroke="#d5cfe0"/>
+<text x="425" y="236" font-size="16" font-weight="600">weekly-report.html</text>
+<text x="425" y="267" font-size="14" class="muted">A local HTML file</text>
+<text x="425" y="302" font-size="13" class="mono accent">.html / .htm</text>
+<path d="M680 268H740" stroke="#7856b8" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="762" y="124" width="398" height="259" rx="10" fill="white" stroke="#d8d4cd"/>
+<path d="M763 166H1159" stroke="#dedbd5"/>
+<circle cx="783" cy="145" r="4" fill="#b5afbd"/><circle cx="799" cy="145" r="4" fill="#b5afbd"/><circle cx="815" cy="145" r="4" fill="#b5afbd"/>
+<text x="841" y="150" font-size="13" class="muted">External browser</text>
+<text x="788" y="203" font-size="19" font-weight="600">Weekly report</text>
+<text x="788" y="229" font-size="13" class="muted">Charts, reports, and standalone demos</text>
+<path d="M789 337H1130" stroke="#e2ded7"/>
+<rect x="808" y="289" width="42" height="48" rx="3" fill="#d8cde9"/><rect x="874" y="265" width="42" height="72" rx="3" fill="#bba6da"/><rect x="940" y="278" width="42" height="59" rx="3" fill="#d8cde9"/><rect x="1006" y="249" width="42" height="88" rx="3" fill="#9071bb"/><rect x="1072" y="264" width="42" height="73" rx="3" fill="#bba6da"/>
+<text x="40" y="413" font-size="14" class="muted">Default HTML application, or a browser you choose in settings.</text>
+</svg>
